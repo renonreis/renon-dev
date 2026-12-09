@@ -1,0 +1,5 @@
+name: zd-gate
+on: pull_request
+jobs:
+  zd-gate:
+    uses: renonreis/project-zero-dawn/.github/workflows/zd-gate-call.yml@v1

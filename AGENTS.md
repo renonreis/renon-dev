@@ -21,6 +21,7 @@ pnpm build && pnpm preview       # static files in dist/, then serve them
 pnpm check && pnpm lint          # astro check (types), Biome (pnpm format fixes)
 pnpm test && pnpm test:e2e       # Vitest, then Playwright on the built site
 pnpm check:islands               # pages without an island never load React
+zd-gate                          # risk gate on this branch (areas in .zd/risk.json; required check `zd-gate / zd-gate`)
 ```
 
 ## Specs
